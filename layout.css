@@ -1,0 +1,149 @@
+/**************** Mobil ***********/
+.grid_1-1-1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+}
+.grid_1-1-1-1 .gal1 {
+  grid-column: 1 / span 2;
+  grid-row: 1 / span 2;
+}
+.grid_1-1-1-1 .gal2 {
+  grid-column: 3 / span 2;
+}
+.grid_1-1-1-1 .gal5 {
+  grid-column: span 3;
+}
+
+@media (max-width: 900px) {
+  .grid_1-1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
+  }
+  .grid_1-1-1-1 .gal1 {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+  .grid_1-1-1-1 .gal3 {
+    grid-column: 1;
+    grid-row: 3;
+  }
+  .grid_1-1-1-1 .gal4 {
+    grid-column: 2;
+    grid-row: 3;
+  }
+
+  .grid_1-1-1-1 .gal2 {
+    grid-column: span 2;
+  }
+
+  .grid_1-1-1-1 .gal6 {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+
+  .grid_1-1-1-1 .gal5 {
+    grid-column: span 2;
+  }
+}
+/**************** Desktop ***********/
+@media (min-width: 1000px) {
+  /************** Generalt alle ************/
+  p {
+    margin-block: 2rem 2rem;
+  }
+  h1 {
+    display: inline-block;
+    width: 550px;
+  }
+  h2 {
+    margin-block: 3rem 1rem;
+  }
+  nav {
+    margin-left: 0.5rem;
+    margin-right: 0.5rem;
+    border-radius: 2rem;
+    padding: 1rem;
+    background: black;
+    box-shadow: 0 0 0 4px #834fa3;
+  }
+  /**************** Forside ***********/
+  .grid_2-1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+  }
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .order {
+    order: -1;
+  }
+  /**** Forside text *****/
+  .min_computer_link {
+    display: inline-block;
+    width: 550px;
+  }
+  /**************** Min computer ***********/
+
+  /**************** Operativesystemer ***********/
+  .grid_5-3 {
+    display: grid;
+    grid-template-columns: 5fr 3fr;
+    gap: 20px;
+  }
+  .grid_2-3 {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 20px;
+    align-self: stretch;
+    object-fit: cover;
+  }
+  .grid_3-2 {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    align-items: start;
+  }
+  /***** Operativesystemer text *****/
+
+  /**************** Komponenter ***********/
+  .grid_1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .grid_1-1-1 .flex_col {
+    display: flex;
+    flex-direction: column;
+  }
+  .grid_1-1-1 .flex_col :last-child {
+    margin-top: auto;
+  }
+  /**************** Galleri ***********/
+  .grid_1-1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+  }
+  .gal1 {
+    grid-column: 1 / span 2;
+    grid-row: 1 / span 2;
+  }
+  .gal2 {
+    grid-column: 3 / span 2;
+  }
+  .gal5 {
+    grid-column: span 3;
+  }
+  img {
+    align-self: stretch;
+    object-fit: cover;
+  }
+  /******* Galleri text ******/
+  .galleri_h1 {
+    margin-top: 1rem;
+  }
+}
